@@ -1,2 +1,3 @@
 Commit 1: Learning Git Reset
 Commit 2: Understanding Soft Reset
+Commit 3: Understanding Mixed Reset
