@@ -1,1 +1,2 @@
 Welcome to Git Collaboration.
+This change is made by User 1.
